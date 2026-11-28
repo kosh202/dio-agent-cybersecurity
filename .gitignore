@@ -1,0 +1,28 @@
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Arquivos locais do harness
+.claude/settings.local.json
+.antigravity/
+*.local
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Bancos de dados locais
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs e temporários
+*.log
+.tmp/
+
+# Variáveis de ambiente e segredos
+.env
+.env.*
+!.env.example
